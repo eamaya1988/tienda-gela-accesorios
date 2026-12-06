@@ -312,6 +312,10 @@
                     <a href="https://www.facebook.com/gela.accesories.5" target="_blank" rel="noopener noreferrer" class="footer__social-btn" title="Facebook">
                         <svg xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
                     </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="footer__social-btn" title="YouTube">
+                        <svg xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+
                 </div>
             </div>
 
@@ -322,13 +326,7 @@
                 <div class="footer__map-container">
                     <!-- Mapa embebido de Google Maps optimizado para rendimiento -->
                     <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52343.08435772354!2d-57.994369728369165!3d-34.92043086955792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e62b1f0085a1%3A0xbcfc44f0547312e3!2sLa%20Plata%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1791160353049!5m2!1ses!2sar" 
-                        width="100%" 
-                        height="120" 
-                        style="border:0;" 
-                        allowfullscreen="" 
-                        loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade">
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52343.08435772354!2d-57.994369728369165!3d-34.92043086955792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e62b1f0085a1%3A0xbcfc44f0547312e3!2sLa%20Plata%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1791160353049!5m2!1ses!2sar" width="100%" height="120" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
                 </div>
             </div>
@@ -336,37 +334,47 @@
         </div>
 
         <!-- Fila Inferior: Medios de Pago, Envío y Sellos de Seguridad -->
+            <!-- Fila Inferior: Medios de Pago, Envío y Sellos de Seguridad (Con imágenes reales) -->
         <div class="footer__trust-bar">
+            
+            <!-- Grupo 1: Medios de Pago -->
             <div class="footer__trust-group">
                 <span class="footer__trust-label">Medios de Pago</span>
                 <div class="footer__badges">
-                    <!-- Se usan placeholders visuales limpios en CSS mientras pones tus imágenes -->
-                    <span class="badge-card badge-card--visa">Visa</span>
-                    <span class="badge-card badge-card--master">Mastercard</span>
-                    <span class="badge-card badge-card--amex">Amex</span>
+                    <img src="./assets/img/logos/logo-visa.png" alt="Visa" class="footer__logo-img" title="Visa">
+                    <img src="./assets/img/logos/logo-mastercard.png" alt="Mastercard" class="footer__logo-img" title="Mastercard">
+                    <img src="./assets/img/logos/logo-amex.png" alt="American Express" class="footer__logo-img" title="American Express">
+                    <img src="./assets/img/logos/logo-billetera-virtual.png" alt="Billetera Virtual" class="footer__logo-img" title="Billetera Virtual">
+                    <img src="./assets/img/logos/logo-cash.png" alt="Efectivo" class="footer__logo-img" title="Efectivo">
                 </div>
             </div>
 
+            <!-- Grupo 2: Métodos de Envío -->
             <div class="footer__trust-group">
                 <span class="footer__trust-label">Métodos de Envío</span>
                 <div class="footer__badges">
-                    <span class="badge-card badge-card--shipping">Correo Arg</span>
-                    <span class="badge-card badge-card--shipping">Andreani</span>
+                    <img src="./assets/img/logos/logo-correo-argentino.png" alt="Correo Argentino" class="footer__logo-img" title="Correo Argentino">
+                    <img src="./assets/img/logos/logo-andreani.png" alt="Andreani" class="footer__logo-img" title="Andreani">
                 </div>
             </div>
 
+            <!-- Grupo 3: Sellos de Seguridad -->
             <div class="footer__trust-group">
                 <span class="footer__trust-label">Seguridad</span>
                 <div class="footer__badges">
-                    <span class="badge-card badge-card--secure">SSL Secure</span>
-                    <span class="badge-card badge-card--afip">Data Fiscal</span>
+                    <img src="./assets/img/logos/logo-ssl.webp" alt="Sitio Seguro SSL" class="footer__logo-img" title="Sitio Seguro SSL">
+                    <!-- Si estás en Argentina, aquí suele ir el logo de la AFIP (Data Fiscal) -->
+                    <a href="https://www.arca.gob.ar/" target="_blank" rel="noopener noreferrer">
+                        <img src="./assets/img/logos/logo-arca.png" alt="Data Fiscal AFIP" class="footer__logo-img" title="Data Fiscal">
+                    </a>
                 </div>
             </div>
         </div>
 
+
         <!-- Copyright -->
         <div class="footer__copyright">
-            <p>Copyright © 2026 Gela Joyas. Todos los derechos reservados. | Desarrollado en sintonía con la marca.</p>
+            <p>Copyright © 2026 Gela Joyas. Todos los derechos reservados. | Desarrollado en sintonía con la marca.</p>            
         </div>
     </footer>
 

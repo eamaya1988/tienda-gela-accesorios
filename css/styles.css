@@ -662,6 +662,59 @@ body {
   color: var(--color-muted);
 }
 
+/* Contenedor de los grupos de confianza */
+.footer__trust-bar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(31, 36, 33, 0.1);
+}
+
+.footer__trust-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footer__trust-label {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-primary);
+}
+
+.footer__badges {
+  display: flex;
+  gap: 0.75rem; /* Un poco más de espacio entre logos */
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* NUEVO: Estilos estandarizados para las imágenes de los logos */
+.footer__logo-img {
+  height: 32px;            /* Altura fija para que todos queden alineados simétricamente */
+  width: auto;             /* Mantiene la proporción del logo sin deformarlo */
+  background-color: var(--color-surface); /* Fondo blanco por si tus logos tienen transparencias oscuras */
+  border: 1px solid var(--color-border);  /* Borde sutil sintonizado con tu marca */
+  padding: 4px 8px;        /* Espacio interno tipo "tarjeta" */
+  border-radius: 4px;      /* Bordes ligeramente redondeados */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03); /* Sombra muy suave */
+  object-fit: contain;     /* Asegura que el logo quepa perfecto en la caja */
+  transition: transform 0.2s ease;
+}
+
+/* Efecto hover interactivo para los logos */
+.footer__logo-img:hover {
+  transform: scale(1.05);
+}
+
 
 
 /* ==========================================================================
