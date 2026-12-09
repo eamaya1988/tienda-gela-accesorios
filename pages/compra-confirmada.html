@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gela | Pedido confirmado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/png" href="../assets/img/ui/logo.png">
+</head>
+<body>
+  <header class="header">
+    <div class="header__brand">
+      <a href="../index.html" class="nav__link">
+        <img src="../assets/img/ui/logo.png" alt="Logotipo oficial de Gela Joyas" width="120" class="header__logo">
+      </a>
+      <div class="header__textos">
+        <h1 class="header__title">Gela Accesorios</h1>
+      </div>
+    </div>
+    <nav class="header__actions" aria-label="Accesos rápidos">
+      <a href="./carrito.html" class="action-btn action-btn--cart" title="Carrito de Compras" aria-label="Carrito de compras">
+        <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <span class="cart-badge">0</span>
+      </a>
+    </nav>
+  </header>
+  <nav class="nav" aria-label="Navegación principal">
+    <ul class="nav__list">
+      <li class="nav__item"><a href="../index.html" class="nav__link">Inicio</a></li>
+      <li class="nav__item"><a href="./productos.html" class="nav__link">Productos</a></li>
+      <li class="nav__item"><a href="./carrito.html" class="nav__link">Carrito</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    <section class="order-confirmation" id="order-confirmation" aria-labelledby="confirmation-title" hidden>
+      <div class="order-confirmation__header">
+        <span class="order-confirmation__icon" aria-hidden="true">✓</span>
+        <p class="cart-eyebrow">Simulación completada</p>
+        <h2 id="confirmation-title">¡Gracias por tu compra!</h2>
+        <p>Tu pedido de prueba quedó registrado en esta sesión. No se realizó ningún cobro.</p>
+      </div>
+      <div class="order-receipt">
+        <div class="order-receipt__heading">
+          <div>
+            <p class="cart-eyebrow">Número de pedido</p>
+            <strong id="order-number"></strong>
+          </div>
+          <time id="order-date"></time>
+        </div>
+        <section class="order-receipt__section" aria-labelledby="order-items-title">
+          <h3 id="order-items-title">Productos</h3>
+          <div id="order-items"></div>
+        </section>
+        <section class="order-receipt__section" aria-labelledby="order-delivery-title">
+          <h3 id="order-delivery-title">Entrega y pago</h3>
+          <p><span>Entrega</span><strong id="order-shipping"></strong></p>
+          <p id="order-address-row"><span>Destino</span><strong id="order-address"></strong></p>
+          <p><span>Forma de pago</span><strong id="order-payment"></strong></p>
+          <p><span>Correo informado</span><strong id="order-email"></strong></p>
+        </section>
+        <section class="order-receipt__section order-receipt__totals" aria-label="Totales del pedido">
+          <p><span>Subtotal</span><strong id="order-subtotal"></strong></p>
+          <p id="order-discount-row" hidden><span>Descuento promocional</span><strong id="order-discount"></strong></p>
+          <p><span>Envío</span><strong id="order-shipping-cost"></strong></p>
+          <p class="cart-totals__total"><span>Total simulado</span><strong id="order-total"></strong></p>
+        </section>
+      </div>
+      <p class="order-confirmation__notice">Esta es una experiencia educativa: no se procesó un pago, no se envió un correo y no se generó un envío real.</p>
+      <div class="order-confirmation__actions">
+        <a class="cart-primary-btn" href="../index.html">Volver al inicio</a>
+        <a class="cart-continue" href="./productos.html">Seguir comprando</a>
+      </div>
+    </section>
+    <section class="order-not-found" id="order-not-found" aria-labelledby="order-not-found-title" hidden>
+      <h2 id="order-not-found-title">No encontramos un pedido reciente</h2>
+      <p>La confirmación solo está disponible en la pestaña donde completaste la simulación.</p>
+      <a class="cart-primary-btn" href="./carrito.html">Volver al carrito</a>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>&copy; 2026 Gela Accesorios. Todos los derechos reservados.</p>
+    <p><a href="mailto:contacto@gela.com">contacto@gela.com</a></p>
+  </footer>
+  <script src="../js/carrito.js" defer></script>
+  <script src="../js/compra-confirmada.js" defer></script>
+</body>
+</html>

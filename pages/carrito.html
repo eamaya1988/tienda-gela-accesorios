@@ -3,83 +3,125 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gela | Catálogo de Productos y Reseñas</title>
-
-  <!-- Google Fonts -->
+  <title>Gela | Mi carrito</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-  <!-- CSS Externo -->
   <link rel="stylesheet" href="../css/styles.css">
-
-  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="icon" type="image/png" href="../assets/img/ui/logo.png">
 </head>
 <body>
-
-  <!-- Encabezado -->
   <header class="header">
-        <!-- Bloque 1: Marca (Izquierda) -->
-        <div class="header__brand">
-            <a href="../index.html" class="nav__link">
-            <img src="../assets/img/ui/logo.png" alt="Logotipo oficial de Gela Joyas" width="120" class="header__logo">
-            </a>
-            <div class="header__textos">
-            <h1 class="header__title">Gela Accesorios</h1>            
-            </div>
-        </div>
-        <!-- Bloque 2: Buscador (Centro) -->
-        <form class="search-container" onsubmit="return false;">
-            <input type="search" placeholder="Buscar..." class="search-input">
-            <button type="submit" class="search-btn">🔍</button>
-        </form>
-        <!-- Bloque 3: Espaciador Invisible (Derecha) -->
-        <nav class="header__actions">
-            <!-- Icono de Usuario -->
-            <a href="./login.html" class="action-btn" title="Iniciar Sesión">
-                <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-            </a>
-            <!-- Icono de Favoritos -->
-            <a href="./favoritos.html" class="action-btn" title="Mis Favoritos">
-                <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-            </a>
-            <!-- Icono de Carrito con Contador -->
-            <a href="./carrito.html" class="action-btn action-btn--cart" title="Carrito de Compras">
-                <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                <span class="cart-badge">2</span>
-            </a>
-        </nav>
-    </header>
-
-  <!-- Navegación -->
-  <nav class="nav">
-        <ul class="nav__list">
-            <li class="nav__item"><a href="../index.html" class="nav__link">Inicio</a></li>            
-            <li class="dropdown nav__item">
-                <a href="./productos.html" class="drop-btn">Productos ▾</a>
-                <ul class="dropdown-menu">
-                    <li><a href="#">Plata 925</a></li>
-                    <li><a href="#">Acero Quirúrgico</a></li>
-                    <li><a href="#">Acero Blanco</a></li>
-                    <li><a href="#">Acero Dorado</a></li>
-                </ul>
-            </li>
-            <li class="nav__item"><a href="./contacto.html" class="nav__link">Contacto</a></li>
-            <li class="nav__item"><a href="./ayuda.html" class="nav__link">Ayuda</a></li>
-        </ul>
+    <div class="header__brand">
+      <a href="../index.html" class="nav__link">
+        <img src="../assets/img/ui/logo.png" alt="Logotipo oficial de Gela Joyas" width="120" class="header__logo">
+      </a>
+      <div class="header__textos">
+        <h1 class="header__title">Gela Accesorios</h1>
+      </div>
+    </div>
+    <form class="search-container" onsubmit="return false;">
+      <input type="search" placeholder="Buscar..." class="search-input" aria-label="Buscar productos">
+      <button type="submit" class="search-btn" aria-label="Buscar">🔍</button>
+    </form>
+    <nav class="header__actions" aria-label="Accesos rápidos">
+      <a href="./login.html" class="action-btn" title="Iniciar Sesión" aria-label="Iniciar sesión">
+        <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      </a>
+      <a href="./favoritos.html" class="action-btn" title="Mis Favoritos" aria-label="Mis favoritos">
+        <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      </a>
+      <a href="./carrito.html" class="action-btn action-btn--cart" title="Carrito de Compras" aria-label="Carrito de compras">
+        <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <span class="cart-badge">0</span>
+      </a>
     </nav>
-  
+  </header>
 
-  <!-- Contenido Principal -->
-  <main class="main-content">        
-      <h2 class="section-title"><PROXIMAMENTE class="">PROXIMAMENTE...</PROXIMAMENTE></h2>
+  <nav class="nav" aria-label="Navegación principal">
+    <ul class="nav__list">
+      <li class="nav__item"><a href="../index.html" class="nav__link">Inicio</a></li>
+      <li class="dropdown nav__item">
+        <a href="./productos.html" class="drop-btn">Productos ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="./productos.html">Plata 925</a></li>
+          <li><a href="./productos.html">Acero Quirúrgico</a></li>
+          <li><a href="./productos.html">Acero Blanco</a></li>
+          <li><a href="./productos.html">Acero Dorado</a></li>
+        </ul>
+      </li>
+      <li class="nav__item"><a href="./contacto.html" class="nav__link">Contacto</a></li>
+      <li class="nav__item"><a href="./ayuda.html" class="nav__link">Ayuda</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    <section class="cart-page" aria-labelledby="cart-title">
+      <div class="cart-heading">
+        <div>
+          <p class="cart-eyebrow">Gela Accesorios</p>
+          <h2 class="section-title" id="cart-title">Mi carrito</h2>
+        </div>
+        <a class="cart-continue" href="./productos.html">← Seguir comprando</a>
+      </div>
+
+      <section class="installment-progress" aria-labelledby="installment-title">
+        <div class="installment-progress__copy">
+          <span class="installment-progress__icon" aria-hidden="true">✦</span>
+          <div>
+            <h3 id="installment-title">Cuotas sin interés</h3>
+            <p id="installment-message" aria-live="polite">Agregá productos para conocer cuánto te falta.</p>
+          </div>
+        </div>
+        <div class="installment-progress__track" role="progressbar" aria-label="Progreso para obtener 3 cuotas sin interés" aria-valuemin="0" aria-valuemax="50000" aria-valuenow="0">
+          <span class="installment-progress__bar"></span>
+        </div>
+        <p class="installment-progress__caption">3 cuotas sin interés en compras desde $50.000</p>
+      </section>
+
+      <div class="cart-layout">
+        <section class="cart-items" aria-label="Productos en el carrito">
+          <div class="cart-items__heading">
+            <h3>Productos <span id="cart-item-count">(0)</span></h3>
+          </div>
+          <div id="cart-items-list"></div>
+          <div class="cart-empty" id="cart-empty" hidden>
+            <span class="cart-empty__icon" aria-hidden="true">♡</span>
+            <h3>Tu carrito está vacío</h3>
+            <p>Descubrí nuestros accesorios y encontrá tu próximo favorito.</p>
+            <a class="cart-primary-btn" href="./productos.html">Ver productos</a>
+          </div>
+          <p class="cart-feedback" id="cart-feedback" role="status" aria-live="polite"></p>
+        </section>
+
+        <aside class="cart-summary" aria-labelledby="summary-title">
+          <h3 id="summary-title">Resumen de compra</h3>
+          <form class="promo-form" id="promo-form">
+            <label for="promo-code">Código promocional</label>
+            <div class="promo-form__controls">
+              <input id="promo-code" name="promo-code" type="text" placeholder="Ingresá tu código" autocomplete="off">
+              <button type="submit">Aplicar</button>
+            </div>
+            <p class="promo-hint">Probá el código de demostración <strong>GELA10</strong> (10% de descuento).</p>
+            <p class="promo-feedback" id="promo-feedback" role="status" aria-live="polite"></p>
+            <button class="promo-remove" id="remove-promo" type="button" hidden>Quitar código</button>
+          </form>
+          <div class="cart-totals">
+            <p><span>Subtotal</span><strong id="cart-subtotal">$0</strong></p>
+            <p class="cart-discount" id="cart-discount-row" hidden><span>Descuento</span><strong id="cart-discount">−$0</strong></p>
+            <p class="cart-totals__total"><span>Total</span><strong id="cart-total">$0</strong></p>
+          </div>
+          <p class="cart-payment-note">El costo de envío se calcula en el siguiente paso.</p>
+          <a class="cart-primary-btn cart-summary__checkout" id="checkout-link" href="./checkout.html" hidden>Continuar con la compra</a>
+        </aside>
+      </div>
+    </section>
   </main>
 
-  <!-- Pie de página -->
   <footer class="footer">
     <p>&copy; 2026 Gela Accesorios. Todos los derechos reservados.</p>
     <p><a href="mailto:contacto@gela.com">contacto@gela.com</a></p>
   </footer>
-
+  <script src="../js/carrito.js" defer></script>
 </body>
 </html>
