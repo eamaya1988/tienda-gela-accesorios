@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gela | Finalizar compra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/png" href="../assets/img/ui/logo.png">
+</head>
+<body>
+  <header class="header">
+    <div class="header__brand">
+      <a href="../index.html" class="nav__link">
+        <img src="../assets/img/ui/logo.png" alt="Logotipo oficial de Gela Joyas" width="120" class="header__logo">
+      </a>
+      <div class="header__textos">
+        <h1 class="header__title">Gela Accesorios</h1>
+      </div>
+    </div>
+    <nav class="header__actions" aria-label="Accesos rápidos">
+      <a href="./carrito.html" class="action-btn action-btn--cart" title="Carrito de Compras" aria-label="Carrito de compras">
+        <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <span class="cart-badge">0</span>
+      </a>
+    </nav>
+  </header>
+  <nav class="nav" aria-label="Navegación principal">
+    <ul class="nav__list">
+      <li class="nav__item"><a href="../index.html" class="nav__link">Inicio</a></li>
+      <li class="nav__item"><a href="./productos.html" class="nav__link">Productos</a></li>
+      <li class="nav__item"><a href="./carrito.html" class="nav__link">Volver al carrito</a></li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+    <section class="checkout-page" aria-labelledby="checkout-title">
+      <div class="checkout-heading">
+        <div>
+          <p class="cart-eyebrow">Último paso</p>
+          <h2 class="section-title" id="checkout-title">Finalizar compra</h2>
+        </div>
+        <a class="cart-continue" href="./carrito.html">← Volver al carrito</a>
+      </div>
+      <ol class="checkout-steps" aria-label="Pasos de compra">
+        <li class="checkout-steps__complete">Carrito</li>
+        <li aria-current="step">Entrega y pago</li>
+        <li>Confirmación</li>
+      </ol>
+      <p class="checkout-demo-note"><strong>Modo de demostración:</strong> no se realizan cobros ni se envían datos. No ingreses información real de tarjetas.</p>
+
+      <form class="checkout-layout" id="checkout-form">
+        <div class="checkout-form-sections">
+          <section class="checkout-section" aria-labelledby="contact-title">
+            <h3 id="contact-title">Tus datos</h3>
+            <div class="checkout-fields">
+              <div class="checkout-field">
+                <label for="customer-name">Nombre y apellido</label>
+                <input id="customer-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="checkout-field">
+                <label for="customer-email">Correo electrónico</label>
+                <input id="customer-email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="checkout-field">
+                <label for="customer-phone">Teléfono</label>
+                <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+            </div>
+          </section>
+
+          <fieldset class="checkout-section checkout-choice-group">
+            <legend>¿Cómo querés recibir tu pedido?</legend>
+            <div class="checkout-choice-grid">
+              <label class="checkout-choice">
+                <input type="radio" name="shipping" value="correo" checked>
+                <span><strong>Correo Argentino</strong><small>Envío a domicilio · $3.500</small></span>
+              </label>
+              <label class="checkout-choice">
+                <input type="radio" name="shipping" value="andreani">
+                <span><strong>Andreani</strong><small>Envío a domicilio · $4.500</small></span>
+              </label>
+              <label class="checkout-choice">
+                <input type="radio" name="shipping" value="pickup">
+                <span><strong>Retiro por el local</strong><small>La Plata · Sin cargo</small></span>
+              </label>
+            </div>
+            <p class="checkout-demo-caption">Los costos de envío son valores de prueba para esta simulación.</p>
+            <div class="checkout-address" id="checkout-address">
+              <div class="checkout-field">
+                <label for="shipping-address">Dirección</label>
+                <input id="shipping-address" name="address" type="text" autocomplete="street-address" required>
+              </div>
+              <div class="checkout-fields checkout-fields--address">
+                <div class="checkout-field">
+                  <label for="shipping-city">Ciudad</label>
+                  <input id="shipping-city" name="city" type="text" autocomplete="address-level2" required>
+                </div>
+                <div class="checkout-field">
+                  <label for="shipping-postal">Código postal</label>
+                  <input id="shipping-postal" name="postalCode" type="text" autocomplete="postal-code" required>
+                </div>
+              </div>
+            </div>
+            <p class="checkout-pickup-note" id="checkout-pickup-note" hidden>El pedido quedará preparado para retirar en el local de La Plata.</p>
+          </fieldset>
+
+          <fieldset class="checkout-section checkout-choice-group">
+            <legend>Elegí cómo pagar</legend>
+            <div class="checkout-choice-grid">
+              <label class="checkout-choice">
+                <input type="radio" name="payment" value="card-once" checked>
+                <span><strong>Tarjeta de crédito</strong><small>1 pago · Simulación</small></span>
+              </label>
+              <label class="checkout-choice" id="installment-choice">
+                <input type="radio" name="payment" value="card-three" disabled>
+                <span><strong>Tarjeta de crédito</strong><small id="installment-choice-note">3 cuotas sin interés desde $50.000</small></span>
+              </label>
+              <label class="checkout-choice">
+                <input type="radio" name="payment" value="transfer">
+                <span><strong>Transferencia</strong><small>Se simula la selección, sin transferencia real</small></span>
+              </label>
+            </div>
+            <p class="checkout-payment-note">No solicitamos número de tarjeta, vencimiento ni código de seguridad.</p>
+          </fieldset>
+          <p class="checkout-feedback" id="checkout-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <aside class="checkout-summary" aria-labelledby="checkout-summary-title">
+          <h3 id="checkout-summary-title">Tu pedido</h3>
+          <div class="checkout-summary__items" id="checkout-items"></div>
+          <div class="cart-totals">
+            <p><span>Subtotal</span><strong id="checkout-subtotal">$0</strong></p>
+            <p id="checkout-discount-row" class="cart-discount" hidden><span>Descuento</span><strong id="checkout-discount">−$0</strong></p>
+            <p><span>Envío</span><strong id="checkout-shipping">$0</strong></p>
+            <p class="cart-totals__total"><span>Total</span><strong id="checkout-total">$0</strong></p>
+          </div>
+          <p class="checkout-installment-message" id="checkout-installment-message"></p>
+          <button class="cart-primary-btn checkout-submit" type="submit">Confirmar pedido de prueba</button>
+          <p class="checkout-safe-note">Al confirmar, verás una pantalla de pedido completado. No se procesará ningún pago real.</p>
+        </aside>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>&copy; 2026 Gela Accesorios. Todos los derechos reservados.</p>
+    <p><a href="mailto:contacto@gela.com">contacto@gela.com</a></p>
+  </footer>
+  <script src="../js/carrito.js" defer></script>
+  <script src="../js/checkout.js" defer></script>
+</body>
+</html>
